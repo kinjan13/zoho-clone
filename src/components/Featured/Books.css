@@ -1,0 +1,139 @@
+/* General layout */
+.books-page {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.books-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #056cb8;
+  padding: 1rem 3rem;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  width: 120px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;
+}
+
+/* Hero Section */
+.books-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.35); /* light white overlay */
+  z-index: 2;
+}
+
+.books-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  max-width: 800px;
+  color: black;
+  padding: 0 20px;
+}
+
+.yellow-text {
+  color: #ffcc00;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow:
+    -1px -1px 0 #111111,
+     1px -1px 0 #111111,
+    -1px  1px 0 #111111,
+     1px  1px 0 #111111;
+}
+.black-text {
+  color: black;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.books-content p {
+  color: #222;
+  margin: 1rem 0 2rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background-color: #056cb8;
+  color: white;
+  padding: 0.75rem 1.8rem;
+  border: 2px solid white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #045fa0;
+}
+
+.demo-btn {
+  background-color: #f8f8f8; /* off white */
+  color: #056cb8;
+  border: 2px solid white;
+  padding: 0.75rem 1.8rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.demo-btn:hover {
+  background-color: #ebebeb;
+}
