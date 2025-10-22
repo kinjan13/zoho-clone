@@ -1,0 +1,185 @@
+/* --- Container Layout --- */
+.demo-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  padding: 60px 80px;
+  font-family: "Segoe UI", sans-serif;
+  gap: 40px;
+}
+
+/* --- Left Side (Testimonial) --- */
+.testimonial-section {
+  width: 45%;
+  background: linear-gradient(145deg, #bbdefb, #e3f2fd);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(13, 71, 161, 0.15);
+  transition: all 0.4s ease;
+}
+
+.testimonial-section:hover {
+  box-shadow: 0 0 25px rgba(13, 71, 161, 0.4);
+  transform: translateY(-4px);
+}
+
+.testimonial-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card h4 {
+  margin-top: 20px;
+  color: #0d47a1;
+  font-weight: bold;
+}
+
+.testimonial-card span {
+  font-size: 13px;
+  color: #555;
+}
+
+.ratings {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.rating-logos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.logo {
+  background: white;
+  border: 1px solid #bbdefb;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #0d47a1;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(13, 71, 161, 0.1);
+}
+
+/* --- Right Side (Form) --- */
+.form-section {
+  width: 50%;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 5px 15px rgba(13, 71, 161, 0.15);
+  border-top: 5px solid #0d47a1;
+  transition: all 0.4s ease;
+}
+
+.form-section:hover {
+  box-shadow: 0 0 25px rgba(13, 71, 161, 0.25);
+}
+
+.form-section h2 {
+  text-align: center;
+  color: #0d47a1;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* --- Inputs --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-grid {
+  display: flex;
+  gap: 15px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #bbdefb;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0d47a1;
+  box-shadow: 0 0 10px rgba(13, 71, 161, 0.3);
+}
+
+/* --- Captcha --- */
+.captcha-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.captcha {
+  font-family: monospace;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0d47a1;
+  background: #e3f2fd;
+  padding: 10px 15px;
+  border-radius: 8px;
+  user-select: none;
+}
+
+/* --- Privacy Text --- */
+.privacy {
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+}
+
+.privacy a {
+  color: #0d47a1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* --- Button --- */
+.submit-btn {
+  background: linear-gradient(90deg, #1565c0, #1e88e5);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #0d47a1, #1565c0);
+  box-shadow: 0 0 15px rgba(13, 71, 161, 0.5);
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .demo-container {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .testimonial-section,
+  .form-section {
+    width: 100%;
+  }
+
+  .input-grid {
+    flex-direction: column;
+  }
+}

@@ -9,7 +9,7 @@ import CRM from "./components/Featured/CRM";
 import Mail from "./components/Featured/Mail";
 import Books from "./components/Featured/Books";
 import People from "./components/Featured/People";
-
+import RequestDemo from "./components/Featured/RequestDemo";
 function Layout() {
   const location = useLocation();
 
@@ -28,6 +28,7 @@ function Layout() {
         <Route path="/crm" element={<CRM />} />
         <Route path="/mail" element={<Mail />} />
         <Route path="/books" element={<Books />} />
+        <Route path="/requestdemo" element={<RequestDemo />} />
         <Route path="/people" element={<People />} />
       </Routes>
     </>

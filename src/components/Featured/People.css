@@ -1,0 +1,140 @@
+/* Navbar */
+.books-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 60px;
+  background-color:  #056cb8;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: yellow;
+}
+
+.logo {
+  width: 130px;
+  height: auto;
+}
+
+/* Analyze Section */
+.analyze-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+  gap: 50px;
+  background: #f9f9f9;
+}
+
+.analyze-content {
+  flex: 1;
+}
+
+.analyze-content h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.analyze-content p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.analyze-video {
+  flex: 1;
+}
+
+.analyze-video video {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* NEW: Analytics Roles Section */
+.analytics-section {
+  text-align: center;
+  background: linear-gradient(to bottom right, #e6f0ff, #cce0ff);
+  padding: 80px 100px;
+  font-family: "Inter", sans-serif;
+}
+
+.analytics-section h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #002b80;
+  margin-bottom: 60px;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+}
+
+.role-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px 25px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0, 43, 128, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 43, 128, 0.1);
+}
+
+.role-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 43, 128, 0.25);
+  background-color: #f0f6ff;
+  border-color: #007bff;
+}
+
+.role-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.role-card h3 {
+  font-size: 1.25rem;
+  color: #003399;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.role-card p {
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .analyze-section {
+    flex-direction: column;
+    padding: 60px 30px;
+  }
+  .analyze-video video {
+    width: 100%;
+  }
+  .analytics-section {
+    padding: 60px 30px;
+  }
+}

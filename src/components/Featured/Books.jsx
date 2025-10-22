@@ -52,7 +52,7 @@ const Books = () => {
             <Link to="/consultant" className="btn-primary">
               Talk to a Consultant
             </Link>
-            <Link to="/demo" className="demo-btn">
+            <Link to="/requestdemo" className="demo-btn">
               Request a Demo
             </Link>
           </div>
